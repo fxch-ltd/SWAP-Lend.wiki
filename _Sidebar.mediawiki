@@ -17,10 +17,10 @@ Market Structure<br />
 
 # Orders
 #* NewOrderMultileg
-#** MultilegOrderCancelReplace
-#** OrderCancelRequest
-#* OrderCancelReject
+#* MultilegOrderCancelReplace
+#* OrderCancelRequest
+#** OrderCancelReject
 #* OrderStatusRequest
-#* ExecutionReport
+#** ExecutionReport
 #* ExecutionAcknowledgement
 #* DontKnowTrade
