@@ -5,18 +5,17 @@ Market Structure<br />
 #* TradingSessionListRequest
 #* TradingSessionList
 
-#Instruments
+# Instruments
 #* SecurityListRequest
 #* SecurityList
 
-Market Data
-MarketDataRequest
-MarketDataRequestReject
-MarketDataIncrementalRefresh
-MarketDataSnapshotFullRefresh
+# Market Data
+#* MarketDataRequest
+#* MarketDataRequestReject
+#* MarketDataIncrementalRefresh
+#* MarketDataSnapshotFullRefresh
 
-
-Orders
+# Orders
 
 NewOrderMultileg			ExecutionReport
 MultilegOrderCancelReplace	ExecutionReport
