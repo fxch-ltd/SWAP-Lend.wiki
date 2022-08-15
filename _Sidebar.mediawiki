@@ -1,2 +1,6 @@
 [https://github.com/fxch-ltd/OTC-Digital/wiki SWAP/Lend ☴ Instant Repo trading]
+Market Structure
+TradingSessionListRequest
+TradingSessionList
+SecurityListRequest
 ### SecurityList
