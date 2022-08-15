@@ -1,4 +1,3 @@
-__NOTOC__
 === Sessions handling ===
 Connection to the system should be established over TCP/IP using SSL security.
 Crypto-RFQ must be configured for individual Institutions and bespoke certificates must be exchanged to enable the use of SSL secured connections.
