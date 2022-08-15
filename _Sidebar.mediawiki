@@ -16,10 +16,11 @@ Market Structure<br />
 #* MarketDataSnapshotFullRefresh
 
 # Orders
-
-NewOrderMultileg			ExecutionReport
-MultilegOrderCancelReplace	ExecutionReport
-OrderCancelReplaceRequest	OrderCancelReject
-OrderStatusRequest			ExecutionReport
-ExecutionAcknowledgement
-DontKnowTrade
+#* NewOrderMultileg
+#* MultilegOrderCancelReplace
+#* OrderCancelRequest
+#* OrderCancelReject
+#* OrderStatusRequest
+#* ExecutionReport
+#* ExecutionAcknowledgement
+#* DontKnowTrade
