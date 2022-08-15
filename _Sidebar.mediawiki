@@ -1,6 +1,7 @@
 [https://github.com/fxch-ltd/SWAP-Lend/wiki SWAP/Lend ☴ Instant Repo trading]
-Market Structure
-TradingSessionListRequest
-TradingSessionList
-SecurityListRequest
+
+Market Structure<br />
+# TradingSessionListRequest
+# TradingSessionList
+#* SecurityListRequest
 ### SecurityList
