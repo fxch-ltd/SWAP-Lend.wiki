@@ -1,4 +1,4 @@
-[https://github.com/fxch-ltd/SWAP-Lend SWAP/Lend ☴ Instant Repo trading]
+[https://github.com/fxch-ltd/SWAP-Lend/wiki SWAP/Lend ☴ Instant Repo trading]
 Market Structure
 TradingSessionListRequest
 TradingSessionList
