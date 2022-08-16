@@ -7,7 +7,7 @@ The request will result in a weekly list of trading sessions with attributes lik
 {|
 |+ Request parameters
 |-
-|Field Name || Data Type || Req'd || Comments
+|!Field Name || Data Type || Req'd || Comments
 |-
 |TradSesReqID || String || ✓ || 
 |-
