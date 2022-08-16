@@ -1,0 +1,8 @@
+Security List Request
+
+The Security List Request message is used to return a list of securities traded on SWAP/Lend that match criteria
+provided on the request.
+
+Only supported SecurityListRequestType[559]:
+4 - All Securities
+
