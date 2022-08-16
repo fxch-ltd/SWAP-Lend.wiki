@@ -11,7 +11,7 @@ The request will result in a weekly list of trading sessions with attributes lik
 |-
 |TradSesReqID || String || ✓ || 
 |-
-|MarketID || || Exchange || XCDE 
+|MarketID || Exchange || || XCDE 
 |-
 |MarketSegmentID || String || || SWAP/Lend 
 |-
