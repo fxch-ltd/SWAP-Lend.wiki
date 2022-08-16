@@ -1,0 +1,17 @@
+GET /api/tradsesslist
+
+The Trading Session List Request is used to request details about the trading sessions available in SWAP/Lend.
+
+The request will result in a weekly list of trading sessions with attributes like trading method, start and end times and other information like supported Order Types, Matching Rules etc.
+
+Request parameters
+
+Field Name	Data Type	Req'd	Comments
+TradSesReqID	String	✓	
+MarketID	Exchange	 	XCDE
+MarketSegmentID	String	 	SWAP/Lend
+TradingSessionID	String	 	
+TradingSessionSubID	String	 	
+TradSesMethod	int	 	Method of Trading
+TradSesMode	int	 	Trading Session Mode
+SubscriptionRequestType	char	✓	Only supported value: 0 = Snapshot
