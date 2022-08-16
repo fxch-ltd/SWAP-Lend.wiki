@@ -9,11 +9,13 @@ The request will result in a weekly list of trading sessions with attributes lik
 |-
 |Field Name || Data Type || Req'd || Comments
 |-
-|TradSesReqID	String	✓	
-MarketID	Exchange	 	XCDE
-MarketSegmentID	String	 	SWAP/Lend
-TradingSessionID	String	 	
-TradingSessionSubID	String	 	
-TradSesMethod	int	 	Method of Trading
-TradSesMode	int	 	Trading Session Mode
-SubscriptionRequestType	char	✓	Only supported value: 0 = Snapshot
+|TradSesReqID || String || ✓ || 
+|-
+|MarketID || || Exchange || XCDE
+|-
+|MarketSegmentID	String	 	SWAP/Lend
+|TradingSessionID	String	 	
+|TradingSessionSubID	String	 	
+|TradSesMethod	int	 	Method of Trading
+|TradSesMode	int	 	Trading Session Mode
+|SubscriptionRequestType	char	✓	Only supported value: 0 = Snapshot
