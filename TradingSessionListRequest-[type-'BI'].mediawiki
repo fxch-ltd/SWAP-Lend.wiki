@@ -11,17 +11,17 @@ The request will result in a weekly list of trading sessions with attributes lik
 |-
 |TradSesReqID || String || ✓ || 
 |-
-|MarketID || || Exchange || XCDE
+|MarketID || || Exchange || XCDE 
 |-
-|MarketSegmentID || String || || SWAP/Lend
+|MarketSegmentID || String || || SWAP/Lend 
 |-
 |TradingSessionID || String || || 
 |-
 |TradingSessionSubID || String || || 
 |-
-|TradSesMethod || int || || Method of Trading
+|TradSesMethod || int || || Method of Trading 
 |-
-|TradSesMode || int || || Trading Session Mode
+|TradSesMode || int || || Trading Session Mode 
 |-
 |SubscriptionRequestType || char || ✓ || Only supported value: 0 = Snapshot
 |}
