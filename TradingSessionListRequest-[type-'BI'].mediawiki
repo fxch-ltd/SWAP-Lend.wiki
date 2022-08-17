@@ -25,3 +25,8 @@ The request will result in a weekly list of trading sessions with attributes lik
 |-
 |SubscriptionRequestType || char || ✓ || Only supported value: 0 = Snapshot
 |}
+
+Response: Trading Session List
+
+The Trading Session List will contain the characteristics of the trading sessions and their state. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
+
