@@ -31,22 +31,19 @@ Response: Trading Session List
 The Trading Session List will contain the characteristics of the current and upcoming trading sessions and their state. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
 
 
-{|
-! Field Name
-! Req'd
-! Comments
-TradSesReqID	 	Provided for a response to a specific Trading Session List Request message (snapshot).
-TrdSessLstGrp	✔	
-TradingSessionID	✔	Identifier for Trading Session
-MarketID	 	XCDE
-MarketSegmentID	 	SWAP/Lend
-TradingSessionDesc	 	Monday
-TradSesMode	 	1 = Testing 2 = Production
-TradSesStatus	✔	0 = Unknown 1 = Halted 2 = Open 3 = Closed 4 = Pre-Open 6 = Request Rejected
-TradSesOpenTime	 	Time of the opening of the trading session
-TradSesCloseTime	 	Closing time of trading session
-TradingSessionRules	 	Insert here the set of "TradingSessionRules" fields defined in "common components of application messages"
-OrdTypeRules	 	Specifies the order types that are valid for trading. The scope of the rule is determined by the context in which the component is used. In this case, the scope is trading session.
+{
+"TradSesReqID":	"As8653jhb4-23"
+"TradSessListGrp": [ {
+                      "TradingSessionID	✔	Identifier for Trading Session
+                      "MarketID	 	XCDE
+                      "MarketSegmentID	 	SWAP/Lend
+                      "TradingSessionDesc	 	Monday
+                      "TradSesMode	 	1 = Testing 2 = Production
+                      "TradSesStatus	✔	0 = Unknown 1 = Halted 2 = Open 3 = Closed 4 = Pre-Open 6 = Request Rejected
+                      "TradSesOpenTime	 	Time of the opening of the trading session
+                      "TradSesCloseTime	 	Closing time of trading session
+                      "TradingSessionRules	 	Insert here the set of "TradingSessionRules" fields defined in "common components of application messages"
+                                            "OrdTypeRules"	 	Specifies the order types that are valid for trading. The scope of the rule is determined by the context in which the component is used. In this case, the scope is trading session.
 NoOrdTypeRules	 	Number of order types
 OrdType	 	1 = Market 2 = Limit 3 =Stop / Stop Loss 4 =Stop Limit 7 =Limit Or Better 8 =Limit With Or Without 9 =On Basis G =Forex Swap
 		
