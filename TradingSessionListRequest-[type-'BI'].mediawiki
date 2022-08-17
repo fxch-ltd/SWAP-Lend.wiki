@@ -28,5 +28,51 @@ The request will result in a weekly list of trading sessions with attributes lik
 
 Response: Trading Session List
 
-The Trading Session List will contain the characteristics of the trading sessions and their state. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
+The Trading Session List will contain the characteristics of the current and upcoming trading sessions and their state. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
 
+
+Field Name	Req'd	Comments
+TradSesReqID	 	Provided for a response to a specific Trading Session List Request message (snapshot).
+TrdSessLstGrp	✔	
+TradingSessionID	✔	Identifier for Trading Session
+MarketID	 	XCDE
+MarketSegmentID	 	SWAP/Lend
+TradingSessionDesc	 	Monday
+TradSesMode	 	1 = Testing 2 = Production
+TradSesStatus	✔	0 = Unknown 1 = Halted 2 = Open 3 = Closed 4 = Pre-Open 6 = Request Rejected
+TradSesOpenTime	 	Time of the opening of the trading session
+TradSesCloseTime	 	Closing time of trading session
+TradingSessionRules	 	Insert here the set of "TradingSessionRules" fields defined in "common components of application messages"
+OrdTypeRules	 	Specifies the order types that are valid for trading. The scope of the rule is determined by the context in which the component is used. In this case, the scope is trading session.
+NoOrdTypeRules	 	Number of order types
+OrdType	 	1 = Market 2 = Limit 3 =Stop / Stop Loss 4 =Stop Limit 7 =Limit Or Better 8 =Limit With Or Without 9 =On Basis G =Forex Swap
+		
+		
+TimeInForceRules	 	specifies the time in force rules that are valid for trading. The scope of the rule is determined by the context in which the component is used. In this case, the scope is trading session
+NoTimeInForceRules	 	Number of time in force techniques
+TimeInForce	 	0 =Day (or session) 1 =Good Till Cancel (GTC) 3 =Immediate Or Cancel (IOC) 4 =Fill Or Kill (FOK) 6 =Good Till Date (GTD) 
+		
+		
+ExecInstRules	 	specifies the execution instructions that are valid for trading. The scope of the rule is determined by the context in which the component is used. In this case, the scope is trading session
+NoExecInstRules	 	Number of execution instructions
+ExecInstValue	 	Indicates execution instructions that are valid for the specified market segment
+		
+		
+MatchRules	 	specifies the matching rules that are valid for trading. The scope of the rule is determined by the context in which the component is used. In this case, the scope is trading session
+NoMatchRules	 	Number of match rules
+MatchAlgorithm	 	The type of algorithm used to match orders in a specific security on an electronic trading platform. Possible values are FIFO, Allocation, Pro-rata, Lead Market Maker, Currency Calendar
+MatchType	 	The point in the matching process at which this trade was matched.
+		
+		
+MarketDataFeedTypes	 	specifies the market data feed types that are valid for trading. The scope of the rule is determined by the context in which the component is used. In this case, the scope is trading session
+NoMDFeedTypes	 	The number of feed types and corresponding book depths associated with a security
+MDFeedType	 	Describes a class of service for a given data feed
+MarketDepth	 	The depth of book associated with a particular feed type
+MDBookType	 	Describes the type of book for which the feed is intended. Can be used when multiple feeds are provided over the same connection
+		
+		
+		
+TransactTime	 	
+Text	 	
+EncodedTextLen	 	Must be set if EncodedText field is specified and must immediately precede it.
+EncodedText	 	Encoded (non-ASCII characters) representation of the Text field in the encoded format specified via the MessageEncoding field.
