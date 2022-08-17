@@ -31,7 +31,10 @@ Response: Trading Session List
 The Trading Session List will contain the characteristics of the current and upcoming trading sessions and their state. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
 
 
-Field Name	Req'd	Comments
+{|
+! Field Name
+! Req'd
+! Comments
 TradSesReqID	 	Provided for a response to a specific Trading Session List Request message (snapshot).
 TrdSessLstGrp	✔	
 TradingSessionID	✔	Identifier for Trading Session
