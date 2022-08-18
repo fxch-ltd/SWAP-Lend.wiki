@@ -15,7 +15,7 @@ The request will result in a weekly list of trading sessions with attributes lik
 |-
 | MarketSegmentID || String || || SWAP/Lend 
 |-
-| TradingSessionID || String in YYYYMMDD format || || 
+| TradingSessionID || String || || in YYYYMMDD format
 |-
 | TradingSessionSubID || String || || 
 |-
