@@ -7,29 +7,36 @@ The request will result in a weekly list of trading sessions with attributes lik
 {|
 |+ Request parameters
 |-
-|!Field Name || Data Type || Req'd || Comments
+| Field Name || Data Type || Req'd || Comments
 |-
-|TradSesReqID || String || ✓ || 
+| TradSesReqID || String || ✓ || 
 |-
-|MarketID || Exchange || || XCDE 
+| MarketID || Exchange || || XCDE 
 |-
-|MarketSegmentID || String || || SWAP/Lend 
+| MarketSegmentID || String || || SWAP/Lend 
 |-
-|TradingSessionID || String || || 
+| TradingSessionID || String || || 
 |-
-|TradingSessionSubID || String || || 
+| TradingSessionSubID || String || || 
 |-
-|TradSesMethod || int || || Method of Trading 
+| TradSesMethod || int || || Method of Trading 
 |-
-|TradSesMode || int || || Trading Session Mode 
+| TradSesMode || int || || Trading Session Mode 
 |-
-|SubscriptionRequestType || char || ✓ || Only supported value: 0 = Snapshot
+| SubscriptionRequestType || char || ✓ || Only supported value: 0 = Snapshot
 |}
 
 Response: Trading Session List
 
 The Trading Session List will contain the characteristics of the current and upcoming trading sessions and their state. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
 
+
+
+
+
+
+
+Example:
 
 {
 "TradSesReqID":	"As8653jhb4-23"
