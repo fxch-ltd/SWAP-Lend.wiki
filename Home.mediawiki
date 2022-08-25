@@ -1,0 +1,48 @@
+Welcome to the SWAP-Lend wiki!
+{| class="wikitable" 
+|-
+! StandardHeader
+! BaseHeader
+! ✓
+! MsgType = BI
+|-
+| TradSesReqID
+| String
+| ✓
+| 
+|-
+| MarketID
+| Exchange
+| 
+| XCDE
+|-
+| MarketSegmentID
+| String
+| 
+| SWAP/Lend
+|-
+| TradingSessionID
+| String
+| 
+| 
+|-
+| TradingSessionSubID
+| String
+| 
+| 
+|-
+| TradSesMethod
+| int
+| 
+| Method of Trading
+|-
+| TradSesMode
+| int
+| 
+| Trading Session Mode
+|-
+| SubscriptionRequestType
+| char
+| ✓
+| Only supported value:<br />0 = Snapshot
+|}
